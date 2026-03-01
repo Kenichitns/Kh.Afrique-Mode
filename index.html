@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KH.Afrique Mode | Site Vitrine</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Prata&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="top-bar">
+        TISSUS AUTHENTIQUES • LIVRAISON RAPIDE • CONSEILS SUR MESURE EN BOUTIQUE
+    </div>
+
+    <nav class="navbar" aria-label="Navigation principale">
+        <div class="nav-container">
+            <div class="logo">
+                KH<span>. </span>AFRIQUE MODE
+            </div>
+
+            <div class="nav-links" id="primary-navigation">
+                <div class="nav-left">
+                    <a href="#collection">Grand Super Wax</a>
+                    <a href="#collection">Bazin Riche</a>
+                </div>
+                
+                <div class="nav-right">
+                    <a href="#story">L'Histoire</a>
+                    <a href="#contact">Contact</a>
+                    
+                    <button id="theme-toggle" class="theme-btn" type="button" aria-label="Changer le thème">
+                        <i class="ph ph-moon" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </div>
+
+            <button 
+                id="mobile-menu-btn" 
+                class="mobile-menu-btn" 
+                type="button" 
+                aria-label="Ouvrir ou fermer le menu"
+                aria-expanded="false" 
+                aria-controls="primary-navigation">
+                <i class="ph ph-list" aria-hidden="true"></i>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+    <header class="hero">
+        <div class="hero-image">
+            <img src="https://sfycdn.speedsize.com/1248e587-3abf-4275-9758-067af013a2cc/vlisco.com/cdn/shop/files/GSW_categorie_Homepage.jpg?v=1767180883&width=2000" alt="Femme africaine portant une tenue en wax africain">
+        </div>
+        <div class="hero-text">
+            <span class="hero-subtitle">DEPUIS 2024</span>
+            <h1 class="hero-title">L'Art de <br> <span>s'habiller</span> Vrai.</h1>
+            <p class="hero-description">KH.Afrique réinvente le textile africain. Des motifs Julius uniques et l'éclat du Grand Super Wax.</p>
+            <a href="#collection" class="btn">Voir la collection</a>
+        </div>
+    </header>
+
+    <div class="marquee-container">
+        <div class="marquee-content">
+            <span class="marquee-item">Authenticité Certifiée <span style="color:var(--color-red)">•</span></span>
+            <span class="marquee-item">Grand Super Wax <span style="color:var(--color-red)">•</span></span>
+            <span class="marquee-item">Julius Premium <span style="color:var(--color-red)">•</span></span>
+            <span class="marquee-item">Authenticité Certifiée <span style="color:var(--color-red)">•</span></span>
+            <span class="marquee-item">Wax Hollandais <span style="color:var(--color-red)">•</span></span>
+        </div>
+    </div>
+
+    <section id="collection" class="collection-section container">
+        <div class="section-header">
+            <h2 class="serif section-title">Nos Iconiques</h2>
+            
+            <div class="filters" aria-label="Filtrer les produits">
+                <button class="filter-btn active" type="button" onclick="filtrerProduits('all')">Tout</button>
+                <button class="filter-btn" type="button" onclick="filtrerProduits('wax')">Wax</button>
+                <button class="filter-btn" type="button" onclick="filtrerProduits('bazin')">Bazin</button>
+                <button class="filter-btn" type="button" onclick="filtrerProduits('julius')">Julius</button>
+                <button class="filter-btn" type="button" onclick="filtrerProduits('gsw')">Grand Super Wax</button>
+            </div>
+        </div>
+
+        <div id="grid-produits" class="product-grid">
+            </div>
+
+        <div class="text-center" style="margin-top: 60px;">
+            <a href="#" class="btn">Voir tout le catalogue</a>
+        </div>
+    </section>
+
+    <section id="story" class="story-section" aria-labelledby="story-title">
+        <div class="container story-container">
+            <div class="story-image">
+                <img src="https://images.unsplash.com/photo-1572506822557-89e432c63283?q=80&w=1000&auto=format&fit=crop" alt="Atelier couture">
+            </div>
+            <div class="story-content">
+                <span class="hero-subtitle">NOTRE HÉRITAGE</span>
+                <h2 id="story-title" class="serif story-title">L'Excellence <br> du <span>tissu.</span></h2>
+                <p class="story-text">Du Bazin riche qui crisse au toucher soyeux du Julius, nous sélectionnons uniquement les étoffes qui traversent le temps.</p>
+                <a href="#contact" class="btn btn-secondary">Visiter nos boutiques</a>
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo footer-logo">KH.AFRIQUE</div>
+                    <p class="footer-text">
+                        Maison spécialisée dans les tissus africains haut de gamme : wax hollandais, bazin riche et Grand Super Wax sélectionnés avec soin.
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h4>Explorer</h4>
+                    <ul>
+                        <li><a href="#">Nouveautés</a></li>
+                        <li><a href="#">Grand Super Wax</a></li>
+                        <li><a href="#">Collection Julius</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Aide</h4>
+                    <ul>
+                        <li><a href="#">Suivre ma commande</a></li>
+                        <li><a href="#">Retours</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Suivez-nous</h4>
+                    <div style="font-size: 1.5rem;">
+                        <i class="ph ph-instagram-logo"></i>
+                        <i class="ph ph-facebook-logo" style="margin-left: 10px;"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center" style="border-top: 1px solid #333; padding-top: 20px; font-size: 0.8rem; color: #666;">
+                &copy; 2024 KH.Afrique Mode.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
